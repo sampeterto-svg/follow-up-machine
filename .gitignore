@@ -4,3 +4,5 @@ data/
 server.log
 server.pid
 *.png
+.wrangler/
+.dev.vars
